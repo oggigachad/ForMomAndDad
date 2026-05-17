@@ -24,7 +24,7 @@ A cinematic, immersive, and emotional tribute website dedicated to my parents. B
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/oggigachad/ForMomAndDad.git
+   git clone https://github.com/oggigachad/ForMomAndDad.git .
    ```
 
 2. **Install dependencies**:
